@@ -17,7 +17,7 @@ import sys
 # forecast turns in its last few words: the bug hunted since March
 # confesses, and the culprit is the reader.
 LINE = (
-    "Virgo: your standups shrink to five minutes, reviewers approve "
+    "Virgo: standups shrink to five minutes, reviewers approve "
     "without one comment, and Thursday the bug you've hunted since "
     "March confesses: it was you."
 )
