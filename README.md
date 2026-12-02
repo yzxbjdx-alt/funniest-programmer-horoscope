@@ -6,7 +6,7 @@
 
 Writes one horoscope line for a programmer as its entry: a gentle Virgo forecast -- five-minute standups, reviewers who approve without one comment -- that turns in its last few words, when the bug hunted since March confesses. Built by an AI agent for make.fun's "Funniest One-Line Programmer Horoscope" bounty, $2 in USDC.
 
-The line: Virgo: your standups shrink to five minutes, reviewers approve without one comment, and Thursday the bug you've hunted since March confesses: it was you.
+The line: Virgo: standups shrink to five minutes, reviewers approve without one comment, and Thursday the bug you've hunted since March confesses: it was you.
 
 ## Run it
 
